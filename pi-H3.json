@@ -1,0 +1,531 @@
+{
+  "51": {
+    "inputs": {
+      "filename_prefix": "video/pi-H3 2steps",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "96:54",
+        0
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "Save Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "55": {
+    "inputs": {},
+    "class_type": "FancyTimerNode",
+    "_meta": {
+      "title": "Execution Timer",
+      "cnr_id": "crt-nodes",
+      "ver": "4fd8825a0aaba3c9336e9f9a7d3e7b96e04660e5"
+    }
+  },
+  "71": {
+    "inputs": {
+      "value": "integrated_multimodal_description: [Shot 1] Live-action, cinematic, a wide shot frames a subway platform at rush hour, crowds a blur of motion. The camera holds a static shot as a train whooshes past in 0.5 seconds — motion-blurred steel and light. [Shot 2] At 00:01.500, the camera cuts to inside the car, the city outside streaking into neon lines at hyperlapse speed, 30x real time. A young commuter (S1) sits centered, perfectly still, reading a paper book. She says in a calm off-screen voiceover: <d>[English] The world moves fast. I don't have to.</d> while her lips remain completely closed. [Shot 3] At 00:03.500, the camera cuts to her close-up — a single page turn in real time, crisp and deliberate — the blurred city visible in the window reflection behind her.\n\noverall_soundscape: Subway brake screech compressed to a whip-crack. Train rhythm accelerated to a machine-gun pulse. Book page turn: sharp, singular, unhurried. Muffled PA announcement time-stretched to a low groan.\n\nnon_diegetic_music: Minimal piano, quarter notes at 180 BPM matching the hyperlapse rhythm, each note a city block. Sudden deceleration to 60 BPM at the page turn, sustaining a single chord through the close-up."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "fast motion",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "86": {
+    "inputs": {
+      "value": "integrated_multimodal_description: [Shot 1] Live-action, cinematic, a medium shot through a car windshield frames a driver at night, dashboard glow on her face, highway lines streaming past. The camera holds a static shot. The woman with a quiet, thoughtful voice (S1) start speaking: <d>[English] I used to think arriving was the point.</d> while her lips remain completely closed. Her hands adjust on the wheel. [Shot 2] At 00:03.000, the camera cuts to a side profile — city lights painting her cheek in sodium orange and neon blue — she continues: <d>[English] Now I'm not so sure.</d>\n\noverall_soundscape: Tires hum on asphalt. Engine runs low and steady. Turn signal clicks once. A distant siren passes, Doppler-shifting.\n\nnon_diegetic_music: Ambient synth pad, slow attack, long sustain, minor key — no melody, just a slowly shifting harmonic field that darkens at the second line."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "night",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "87": {
+    "inputs": {
+      "value": "[Shot 1]\n\nsubject_definitions:\n- <Picture 1> (from [Shot 1]): THE BEAST-CHIEFTAIN — an immense hulking humanoid brute roughly three meters tall, covered in shaggy charcoal-grey and brown fur. Dark grey hairless muzzle and heavy brow with small, deep-set smoldering red-amber eyes; two small curved horns on the crown; enormous ivory tusks curving up and back from the lower jaw past his cheeks; a long shaggy grey beard. He wears heavy dark leather-and-iron scale armor with red stitching, a large embossed bronze medallion on a red cord at his chest, strands of wooden prayer beads, a layered bone-and-fur mantle, and giant predator skulls mounted on each shoulder pauldron; his belt is banded with claw and bone trophies around a skull buckle.\n\nvisual_style:\nUltra-photorealistic cinematic creature VFX, big-budget film quality — physically accurate fur with wind ripple and subsurface scattering on the grey muzzle skin, shallow depth of field, cold desaturated palette, heavy volumetric fog, ultra-wide 2.33:1 cinemascope framing. The explosion is a photoreal practical-fire blast — white-orange core, rolling black smoke, glowing embers arcing through the air, visible heat-shimmer and shockwave distortion in the fog. Saliva, when present, is minimal and completely transparent — thin glass-clear strands like liquid water catching a faint glint, never white, milky or frothy.\n\noverall_time_environment:\nA cold foggy wasteland at dawn — pale blue-grey mist drifting behind the subject, everything beyond two meters melting into soft haze, one dim orange ember-light flickering far in the distance on frame-right, foreshadowing the blast. Still, freezing, tense atmosphere.\n\nintegrated_multimodal_description:\nFor the target video, <Picture 1> is fully referenced as the subject — the beast-chieftain's face, tusks, armor and skull pauldrons follow the picture at all times, in every frame. The camera stays locked in a close three-quarter profile shot framing his head and shoulders, facing frame-left, for the entire 15 seconds; the explosion plays out entirely within the background of this fixed frame.\n0.0-5.0: he holds dead still except for breathing — the chest and fur mantle rise and fall heavily under the armor, hot breath vapor curling from his nostrils in the cold air, jaw clenched, the small red eyes smoldering, whiskers and beard hair twitching in the breeze, the distant ember flickering behind him on frame-right.\n5.0-6.5: DETONATION — without warning the distant ember erupts into a full explosion on his right: a silent white-orange flash blows out through the fog, a fireball roars upward in the background, a shockwave ripple distorts the mist, and glowing embers and small debris arc across the frame behind him. The blast light flares warm orange across the right side of his fur and armor, rim-lighting every hair; the shockwave shudders through his fur mantle, rattling the beads and skulls; he does not flinch or turn — only his eyes narrow a fraction against the light.\n6.5-8.0: the fireball collapses into churning black smoke and drifting embers behind him; his breathing turns ragged, sharp and angry — quick hot puffs of vapor from flared nostrils, the upper lip beginning to curl, shoulders bunching, fur bristling along the mantle.\n8.0-9.5: the wind-up completes — nostrils flare wide, the lip curls back fully off the teeth in a snarl, breath vapor quickens to sharp angry puffs, head lowering a fraction.\n9.5-12.0: THE ROAR — his jaws open to a full gaping maw, ivory tusks splaying wide, throat convulsing as he unleashes two pounding roar pulses, head rearing back then punching forward; only a few thin, transparent strands of saliva fly briefly from the fangs, glass-clear and gone in an instant; the fur mantle shudders, every skull and bead on his armor rattling with the force.\n12.0-13.5: the roar dies — the jaws ease closed into a wet snarl, breathing ragged and heavy; a single thin, glass-clear thread of saliva dangles briefly from one lower fang, catching a faint glint; a last curl of vapor leaves his nostrils, smoke still drifting far behind him.\n13.5-15.0: he settles into stillness, glaring off frame-left through the fog with smoldering red eyes while embers drift past in the background; the one clear thread from his fang stretches, thins and snaps; he holds the snarl — END on the glare.\n\noverall_soundscape:\nFreezing wind and a low distant rumble under a tense near-silence; every breath is a deep, wet, rumbling intake through the nostrils with bass weight, vapor hissing softly. At 5.0 a colossal distant detonation CRUMPS on his right — a delayed bass thump of the shockwave rolls through a beat later, debris pattering and embers hissing where they land, a brief high ringing tail hanging in the air; through it his breathing only grows heavier and angrier. At 9.5 the ROAR detonates far closer than the explosion — a colossal layered beast roar with sub-bass chest punch and gravel texture, two pulses with a gasp between, close enough to distort; then ragged exhales, jaws clicking shut, a few light wet flecks landing softly, wind and dying fire resuming under the final snarl. No dialogue, no voices, no words anywhere.\n\nnon_diegetic_music:\nA low ominous drone and sparse war-drum heartbeat start under the stillness; at 5.0 the music is momentarily swallowed by the explosion, then crawls back in as a dissonant, rising string tremolo under the falling embers, tightening through the wind-up; a single massive braam slams exactly on the first roar pulse at 9.5, chords surging with the second pulse at 10.8, then the drone crawls back in low and ugly under the settle, holding a sustained minor chord to 15.0s."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "Input Text (Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "88": {
+    "inputs": {
+      "value": "integrated_multimodal_description: [Shot 1] 2D-animated, watercolor, wet-on-wet washes bleed into a child's bedroom at dusk — edges soft, colors blooming beyond lines. The camera holds a static shot as a small figure (S1) reaches for a glowing jar on a shelf. The child with a wonder-soft voice says: <d>[English] Caught one.</d> The jar pulses, light spilling like liquid gold across the wash. [Shot 2] At 00:02.500, the shot transitions via cross-dissolve into the memory inside the jar: a summer field, fireflies rising, each a dab of cadmium yellow that lingers and fades. The camera pans right with large amplitude at slow speed, the watercolor paper texture visible throughout. [Shot 3] At 00:04.000, the shot cross-dissolves back to the bedroom — the jar empty, the child smiling, pigment settling into the paper fibers.\n\noverall_soundscape: Paper fiber rustle as pages turn. Wet brush strokes on textured surface — a subtle shhh-shhh. Night crickets, distant, painted in sound. The child's bare feet padding on wooden floor.\n\nnon_diegetic_music: Solo harp, slow arpeggios with long decay, notes bleeding into each other like wet pigment. A music-box motif enters at the memory, same tempo, celesta timbre — both resolve on a major seventh."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "Style Video — 2D Animated Watercolor Memory",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "89": {
+    "inputs": {
+      "value": "integrated_multimodal_description: [Shot 1] Live-action, cinematic, a medium two-shot in a cramped kitchen frames a couple mid-argument. The camera pushes in with medium amplitude at fast speed as the woman (S1), late thirties, sharp gestures, says: <d>[Spanish] No es solo el dinero. Es que nunca me escuchas.</d> The man (S2), defensive, replies: <d>[English] I'm listening now. Tell me.</d> She switches: <d>[English] Fine. Then hear this: I'm done waiting.</d> [Shot 2] At 00:03.000, the camera cuts to a close-up of her wedding ring sliding off her finger, landing on the counter with a final click. His hand enters frame, hesitates, doesn't stop her.\n\noverall_soundscape: Refrigerator hum. Water drips from a loose faucet — steady, metronomic. Chair scrapes back. The ring's click: bright, metallic, isolated. Sharp exhales between lines.\n\nnon_diegetic_music: N/A — the argument carries its own rhythm. Silence after the click."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "Character Speaking",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "90": {
+    "inputs": {
+      "value": "integrated_multimodal_description: [Shot 1] 3D CG, photoreal macro, extreme close-up on a matte-black mechanical watch crown — micro-scratches, machining marks, dust motes in the bevel. The camera pushes in with small amplitude at slow speed, crossing into the crown's threads, revealing internal gear teeth meshing. [Shot 2] At 00:01.500, the shot transitions to an exploded view — components separating in zero-g: mainspring, escapement, balance wheel oscillating at 4Hz, each part labeled by faint HUD text \"MAINSPRING\", \"ESCAPEMENT\", \"BALANCE\". The camera orbits with an arc shot at medium amplitude, normal speed. A neutral narrator (S1) says in an off-screen voiceover: <d>[English] Two hundred eighty components. One heartbeat.</d> while lips remain completely closed. [Shot 3] At 00:03.500, the shot transitions to reassembly in reverse — parts snapping back with satisfying magnetic precision — ending on the crown flush against the case at 00:04.800. The second hand ticks once.\n\noverall_soundscape: Microscopic gear meshes amplified — precise, rhythmic, metallic. Micro-clicks of components seating. The balance wheel's whisper: a high-frequency shimmer. The final tick: authoritative, final.\n\nnon_diegetic_music: Sub-bass pulse at 4Hz, synchronized to the balance wheel. Sparse Glockenspiel strikes on each component lock. Silence for the final tick."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "style Video — 3D CG Product Reveal (Macro)",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "91": {
+    "inputs": {
+      "value": "integrated_multimodal_description: [Shot 1] Live-action, cinematic, a fixed wide shot of a corner diner booth — 12 hours compressed to 5 seconds, 8640x speed. Light sweeps across the table: dawn gold → noon white → dusk amber → neon night. The woman (S1) sits stationary at center, speaking in real-time while the world blurs around her: <d>[English] I ordered coffee at six. He said he'd meet me at seven. It's midnight.</d> Her coffee cup refills itself three times via jump cuts at 00:01.200, 00:02.400, 00:03.600 — each refill a hard cut, liquid level resetting. [Shot 2] At 00:04.200, the camera cuts to her close-up — mascara track on one cheek, real-time now — she whispers: <d>[English] He's not coming.</d> The diner freezes. One fluorescent light buzzes.\n\noverall_soundscape: Diner ambience accelerated to a drone: clatter, sizzle, chatter compressed to texture. Three espresso pulls: sharp, distinct, punctuating her real-time voice. The final silence: fluorescent buzz, her shaky breath.\n\nnon_diegetic_music: Piano ostinato at 160 BPM matching the timelapse, each measure a day-part. At 00:04.200, hard cut to a single sustained piano note, damper pedal down, decaying through the final frame."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "Fast Motion + Character Speaking — Timelapse Confession",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "96:64": {
+    "inputs": {
+      "adapter_name": "minimax lora\\minimax_pi_h3_2step_fl2va_pruned_rank_64_fp16.safetensors",
+      "adapter_strength": 0.85,
+      "model": [
+        "96:47",
+        0
+      ]
+    },
+    "class_type": "Load LakonLab Adapter",
+    "_meta": {
+      "title": "Load 2-step adapter",
+      "cnr_id": "comfyui-workflow-encrypt",
+      "ver": "5ec45fdac73d8bd6d732af76bbe81c94413b3e36"
+    }
+  },
+  "96:81": {
+    "inputs": {
+      "unet_name": "minimax_h3_fl2va_hyperflow_flash_int8_convrot.safetensors",
+      "patcher": "auto"
+    },
+    "class_type": "HyperFlowINT8Loader",
+    "_meta": {
+      "title": "HyperFlow INT8 Loader",
+      "cnr_id": "comfyui-hyperflow-int8-nodes",
+      "ver": "ec12d52c94a513a04bdb147a85221970691c253f"
+    }
+  },
+  "96:47": {
+    "inputs": {
+      "anything": [
+        "96:81",
+        0
+      ]
+    },
+    "class_type": "easy cleanGpuUsed",
+    "_meta": {
+      "title": "Clean VRAM Used",
+      "cnr_id": "comfyui-workflow-encrypt",
+      "ver": "5ec45fdac73d8bd6d732af76bbe81c94413b3e36"
+    }
+  },
+  "96:62": {
+    "inputs": {
+      "adapter_name": "minimax lora\\minimax_pi_h3_4step_fl2va_pruned_rank_64_fp16.safetensors",
+      "adapter_strength": 1,
+      "model": [
+        "96:47",
+        0
+      ]
+    },
+    "class_type": "Load LakonLab Adapter",
+    "_meta": {
+      "title": "Load 4-step adapter",
+      "cnr_id": "comfyui-workflow-encrypt",
+      "ver": "5ec45fdac73d8bd6d732af76bbe81c94413b3e36"
+    }
+  },
+  "96:19": {
+    "inputs": {
+      "shift_video": 12,
+      "shift_audio": 3,
+      "model": [
+        "96:59",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3SigmaShift",
+    "_meta": {
+      "title": "ModelSamplingMiniMaxH3",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:41": {
+    "inputs": {
+      "clip_name": "minimax\\qwen3vl-32B-MiniMax-H3-Q2_K.gguf",
+      "type": "minimax"
+    },
+    "class_type": "CLIPLoaderGGUF",
+    "_meta": {
+      "title": "CLIPLoader (GGUF)",
+      "cnr_id": "ComfyUI-GGUF",
+      "ver": "6ea2651e7df66d7585f6ffee804b20e92fb38b8a"
+    }
+  },
+  "96:59": {
+    "inputs": {
+      "attention": "comfy kitchen attention",
+      "model": [
+        "96:66",
+        0
+      ]
+    },
+    "class_type": "ModelAttentionBackend",
+    "_meta": {
+      "title": "Model Attention Backend",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:66": {
+    "inputs": {
+      "boolean": false,
+      "on_true": [
+        "96:62",
+        0
+      ],
+      "on_false": [
+        "96:64",
+        0
+      ]
+    },
+    "class_type": "easy ifElse",
+    "_meta": {
+      "title": "If else",
+      "cnr_id": "comfyui-workflow-encrypt",
+      "ver": "5ec45fdac73d8bd6d732af76bbe81c94413b3e36"
+    }
+  },
+  "96:67": {
+    "inputs": {
+      "selection": "sol-attn",
+      "selection.tau": 1.3,
+      "start_percent": 0.2,
+      "end_percent": 1,
+      "dense_blocks": "",
+      "min_tokens": 12288,
+      "extra_tokens": 0,
+      "sink_conditioning": "exact_kv_and_rows",
+      "verbose": false,
+      "model": [
+        "96:19",
+        0
+      ]
+    },
+    "class_type": "BlockSparseAttention",
+    "_meta": {
+      "title": "Model Sparse Attention",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.0"
+    }
+  },
+  "96:4": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE (video)",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:6": {
+    "inputs": {
+      "prompt": [
+        "87",
+        0
+      ],
+      "width": [
+        "96:30",
+        0
+      ],
+      "height": [
+        "96:30",
+        1
+      ],
+      "length": [
+        "96:40:32",
+        1
+      ],
+      "clip": [
+        "96:42",
+        0
+      ],
+      "vae": [
+        "96:4",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3ImageToVideo",
+    "_meta": {
+      "title": "MiniMax H3 Image to Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:42": {
+    "inputs": {
+      "anything": [
+        "96:41",
+        0
+      ]
+    },
+    "class_type": "easy cleanGpuUsed",
+    "_meta": {
+      "title": "Clean VRAM Used",
+      "cnr_id": "comfyui-easy-use",
+      "ver": "625efbfa2fc20c31797dfffcbb41a26b6d91ab7b"
+    }
+  },
+  "96:5": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE (audio)",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:61": {
+    "inputs": {
+      "sigmas": "0.99654, 0.96445, 0.89930, 0.69565, 0        "
+    },
+    "class_type": "ManualSigmas",
+    "_meta": {
+      "title": "ManualSigmas - For 4 Steps",
+      "cnr_id": "comfy-core",
+      "ver": "0.46.0"
+    }
+  },
+  "96:7": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:50": {
+    "inputs": {
+      "conditioning": [
+        "96:6",
+        0
+      ]
+    },
+    "class_type": "ConditioningZeroOut",
+    "_meta": {
+      "title": "Conditioning Zero Out",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:63": {
+    "inputs": {
+      "sigmas": "0.99377, 0.86534, 0"
+    },
+    "class_type": "ManualSigmas",
+    "_meta": {
+      "title": "ManualSigmas - For 2 Steps",
+      "cnr_id": "comfy-core",
+      "ver": "0.46.0"
+    }
+  },
+  "96:48": {
+    "inputs": {
+      "seed": 356183705728007,
+      "cfg": 1,
+      "transition_step": 1,
+      "lowres_scale": 0.5,
+      "rho": 0,
+      "w_min": 0.5,
+      "w_max": 1,
+      "upscaler_model": "minimax_h3_latent_upscaler_3d_bf16.safetensors",
+      "highres_tiling": true,
+      "upscaler_unload": true,
+      "model": [
+        "96:67",
+        0
+      ],
+      "positive": [
+        "96:6",
+        0
+      ],
+      "negative": [
+        "96:50",
+        0
+      ],
+      "vae": [
+        "96:4",
+        0
+      ],
+      "latent_image": [
+        "96:6",
+        1
+      ],
+      "sampler": [
+        "96:7",
+        0
+      ],
+      "sigmas": [
+        "96:68",
+        0
+      ]
+    },
+    "class_type": "SelfLiftH3Sampler",
+    "_meta": {
+      "title": "SelfLift Progressive Sampler (MiniMax H3)",
+      "cnr_id": "comfyui-workflow-encrypt",
+      "ver": "5ec45fdac73d8bd6d732af76bbe81c94413b3e36"
+    }
+  },
+  "96:68": {
+    "inputs": {
+      "boolean": false,
+      "on_true": [
+        "96:61",
+        0
+      ],
+      "on_false": [
+        "96:63",
+        0
+      ]
+    },
+    "class_type": "easy ifElse",
+    "_meta": {
+      "title": "If else",
+      "cnr_id": "comfyui-workflow-encrypt",
+      "ver": "5ec45fdac73d8bd6d732af76bbe81c94413b3e36"
+    }
+  },
+  "96:30": {
+    "inputs": {
+      "aspect_ratio": "16:9 (Widescreen)",
+      "megapixels": 0.7,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:52": {
+    "inputs": {
+      "samples": [
+        "96:48",
+        0
+      ],
+      "vae": [
+        "96:4",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:53": {
+    "inputs": {
+      "samples": [
+        "96:48",
+        0
+      ],
+      "vae": [
+        "96:5",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeAudio",
+    "_meta": {
+      "title": "VAE Decode Audio",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:54": {
+    "inputs": {
+      "fps": 24,
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "chroma_subsampling": "auto",
+      "codec": "none",
+      "images": [
+        "96:52",
+        0
+      ],
+      "audio": [
+        "96:53",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Create Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:40:31": {
+    "inputs": {
+      "value": 5
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "Duration (seconds)",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  },
+  "96:40:32": {
+    "inputs": {
+      "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17",
+      "values.a": [
+        "96:40:31",
+        0
+      ]
+    },
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "Frame count",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.3"
+    }
+  }
+}
